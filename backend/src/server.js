@@ -63,6 +63,9 @@ app.post('/api/books', async (req, res, next) => {
 app.post('/api/orders', (req, res) => res.status(201).json({
   message: 'Demo order accepted', bookIds: req.body.bookIds || [], orderId: `ORD-${Date.now()}`
 }));
+app.get('/api/error-test', (_req, res) => {
+  res.status(500).json({ error: 'Simulated 500 Internal Server Error for alert verification' });
+});
 app.get('/metrics', async (_req, res) => {
   res.set('Content-Type', client.register.contentType);
   res.end(await client.register.metrics());

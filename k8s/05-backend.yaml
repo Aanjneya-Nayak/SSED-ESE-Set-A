@@ -21,7 +21,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: aanjneya007/bookstore-backend:v1
+          image: aanjneya007/bookstore-backend:v2
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3000

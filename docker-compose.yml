@@ -18,7 +18,7 @@ services:
   backend:
     build:
       context: ./backend
-    image: aanjneya007/bookstore-backend:v1
+    image: aanjneya007/bookstore-backend:v2
     environment:
       PORT: ${PORT:-3000}
       DATABASE_URL: postgresql://${POSTGRES_USER:-bookstore}:${POSTGRES_PASSWORD:-change-me}@db:5432/${POSTGRES_DB:-bookstore}
