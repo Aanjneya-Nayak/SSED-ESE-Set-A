@@ -1,7 +1,7 @@
 # Online Bookstore — Kubernetes Deployment & Monitoring (SSED ESE Set A / AI316B)
 
-> **Student Name:** `<Your Name>`  
-> **University Roll Number:** `<Your Roll Number>`  
+> **Student Name:** `Aanjneya Nayak`  
+> **University Roll Number:** `2400291520001`  
 > **Forked Repository:** `https://github.com/Aanjneya-Nayak/SSED-ESE-Set-A.git`
 
 ---
